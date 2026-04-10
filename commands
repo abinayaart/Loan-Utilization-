@@ -1,0 +1,8 @@
+Backend :
+cd backend
+venv/Scripts/activate
+python run.py
+
+Frontend:
+cd frontend
+npm start

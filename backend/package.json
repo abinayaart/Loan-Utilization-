@@ -1,0 +1,10 @@
+{
+	"dependencies": {
+		"@expo/vector-icons": "^15.0.3"
+	},
+	"devDependencies": {
+		"@types/expo__vector-icons": "^10.0.2",
+		"@types/jest": "^30.0.0",
+		"@types/node": "^25.2.3"
+	}
+}
